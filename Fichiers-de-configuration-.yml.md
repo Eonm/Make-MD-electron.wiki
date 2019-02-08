@@ -3,7 +3,7 @@ Les fichiers de configuration .yml sont utilisés par pandoc pour créer les dif
 :warning: **L'ensemble des chemins utilisés dans les fichiers de configuration.yml sont relatifs à la racine du projet MakeMD.**
 
 ## Métadonnées
-Les fichiers .yml permettent créer les métadonnées d'un document telles que le titre, le nom du ou des auteurs
+Les fichiers .yml permettent créer les métadonnées d'un document telles que le titre, le nom des auteurs
 
 ```yml
 ---
