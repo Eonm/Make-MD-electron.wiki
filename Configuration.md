@@ -1,3 +1,23 @@
-# Modifier les fichiers configuration utilisés par défaut
+# Modifier les fichiers configuration
 
-L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`
+L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présent dans ce répertoire peuvent être changer pour modifier le comportement de MakeMD.
+
+## Restaurer la configuration par défaut
+
+Pour restaurer la configuration par défaut il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstaller au prochain démarrage de l'application.
+
+Il est possible de ne restaurer que certains fichiers, en procédant à leur suppression.
+
+## Makefile
+
+## make-md.rc
+
+Ce fichier contient les variables d’environnement qu'utilise par défaut MakeMD pour créer de nouveaux projets. 
+
+Ces variables sont utilisé pour créer le fichier `.env` situé à la racine de chaque projet MakeMD. Elles servent également à créer les différents dossier du projet (md, pdf, presentation, etc ...).
+
+## Templates/
+
+Le dossier Templates contient les fichiers de configuration `.yml` qu’utilise pandoc pour générer les différents documents (présentation, pdf, gitbook).
+
+Ces fichier permettent de modifier les métadonnées des documents (auteur, titre) ainsi que leur mise en forme (livre, article, rapport, profondeur de la table des matières).
