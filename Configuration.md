@@ -1,4 +1,4 @@
-# Modifier les fichiers configuration
+# Modifier les fichiers de configuration
 
 L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présent dans ce répertoire peuvent être changer pour modifier le comportement de MakeMD.
 
