@@ -1,12 +1,12 @@
 # Modifier les fichiers de configuration
 
-L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présent dans ce répertoire peuvent être changer pour modifier le comportement de MakeMD.
+L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présents dans ce répertoire peuvent être changés pour modifier le comportement de MakeMD.
 
 ## Restaurer la configuration par défaut
 
 Pour restaurer la configuration par défaut il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstaller au prochain démarrage de l'application.
 
-Il est possible de ne restaurer que certains fichiers, en procédant à leur suppression.
+Il est possible de ne restaurer que certains fichiers en procédant à leur suppression.
 
 ## Makefile
 
