@@ -4,7 +4,7 @@ L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/
 
 ## Restaurer la configuration par défaut
 
-Pour restaurer la configuration par défaut il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstaller au prochain démarrage de l'application.
+Pour restaurer la configuration par défaut il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstallés au prochain démarrage de l'application.
 
 Il est possible de ne restaurer que certains fichiers en procédant à leur suppression.
 
