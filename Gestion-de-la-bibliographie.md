@@ -1,3 +1,5 @@
+La bibliographie peut être importée depuis un fichier local ou depuis le site de Zotero.
+
 # Importer sa bibliographie depuis Zotero
 
 ## Importer sa bibliographie depuis un groupe Zotero
