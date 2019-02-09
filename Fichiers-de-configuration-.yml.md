@@ -15,7 +15,7 @@ title: Documentation de MakeMD
 ```
 ## Données bibliographiques
 
-Les fichiers de configuration .yml permettent aussi de préciser l'emplacement du fichier contenant les références bibliographique à utiliser. Idem pour le fichier CSL.
+Les fichiers de configuration .yml permettent aussi de préciser l'emplacement du fichier contenant les références bibliographiques à utiliser. Idem pour le fichier CSL.
 
 ```yml
 ---
@@ -45,7 +45,7 @@ classoption: twoside #oneside // permet de gérer les documents recto-verso
 
 ### Configuration avancée
 
-Toutes les configurations avancées avec latex sont réalisé dans la section `header-includes`.
+Toutes les configurations avancées avec latex sont réalisées dans la section `header-includes`.
 
 ```yml
 ---
@@ -63,7 +63,7 @@ __Préciser la langue à utiliser__
 ```yml
 ---
 header-includes:
-  - \usepackage[french]{babel} # Le titre de la table des matière et les chapitres seront écrit en français
+  - \usepackage[french]{babel} # Le titre de la table des matières et les chapitres seront écrits en français
 ---
 ```
 
