@@ -14,10 +14,10 @@ Il est possible de ne restaurer que certains fichiers en procédant à leur supp
 
 Ce fichier contient les variables d’environnement qu'utilise par défaut MakeMD pour créer de nouveaux projets. 
 
-Ces variables sont utilisées pour créer le fichier `.env` situé à la racine de chaque projet MakeMD. Elles servent également à créer les différents dossier du projet (md, pdf, presentation, etc ...).
+Ces variables sont utilisées pour créer le fichier `.env` situé à la racine de chaque projet MakeMD. Elles servent également à créer les différents dossiers du projet (md, pdf, presentation, etc ...).
 
 ## Templates/
 
 Le dossier Templates contient les fichiers de configuration `.yml` qu’utilise pandoc pour générer les différents documents (présentation, pdf, gitbook).
 
-Ces fichier permettent de modifier les métadonnées des documents (auteur, titre) ainsi que leur mise en forme (livre, article, rapport, profondeur de la table des matières).
+Ces fichiers permettent de modifier les métadonnées des documents (auteur, titre) ainsi que leur mise en forme (livre, article, rapport, profondeur de la table des matières).
