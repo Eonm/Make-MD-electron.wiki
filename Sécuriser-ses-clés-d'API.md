@@ -2,7 +2,7 @@
 
 Pour éviter de dévoiler ses clé d'API dans un fichier de configuration il est possible d'utiliser à la place des variables d’environnement.
 
-Dans notre cas la clé d'API de Zotero pourra être remplacée par la variable d'environnement suivante dans le champs  Zotero API Key : `$ZOTERO_API_KEY`
+Dans notre cas la clé d'API de Zotero pourra être remplacée par la variable d'environnement suivante dans le champ  Zotero API Key : `$ZOTERO_API_KEY`
 
 Le contenu de la variable d’environnement `$ZOTERO_API_KEY` devra ensuite être défini dans le fichier `~/.bashrc` en y rajoutant la ligne de code suivante :
 ```sh
