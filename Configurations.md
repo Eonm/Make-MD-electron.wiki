@@ -22,4 +22,4 @@ Ces variables sont utilisées pour créer le fichier `.env` situé à la racine 
 
 Le dossier Templates contient les fichiers de configuration `.yml` qu’utilise pandoc pour générer les différents documents (présentation, pdf, gitbook).
 
-Ces fichiers permettent de modifier les métadonnées des documents (auteur, titre) ainsi que leur mise en forme (livre, article, rapport, profondeur de la table des matières).
+Ces fichiers permettent de [modifier les métadonnées](../Fichiers-de-configuration-.yml) des documents (auteur, titre) ainsi que leur mise en forme (livre, article, rapport, profondeur de la table des matières).
