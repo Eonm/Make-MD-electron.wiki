@@ -1,4 +1,4 @@
-# Les variables d'environement
+# Les variables d'environnement
 
 Pour éviter de dévoiler ses clé d'API dans un fichier de configuration il est possible d'utiliser à la place des variables d’environnement.
 
