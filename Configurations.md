@@ -10,7 +10,7 @@ Il est possible de ne restaurer que certains fichiers en procédant à leur supp
 
 ## Makefile
 
-Le fichier Makefile est utilisé par le logiciel [make](https://fr.wikipedia.org/wiki/Make) pour créer l'ensemble des documents. Ce fichier peut être modifié pour changer la façon dont pandoc créé les documents.
+Le fichier Makefile est utilisé par le logiciel [make](https://fr.wikipedia.org/wiki/Make) pour créer l'ensemble des documents. Ce fichier peut être modifié pour changer la façon dont pandoc créer les documents.
 
 ## make-md.rc
 
