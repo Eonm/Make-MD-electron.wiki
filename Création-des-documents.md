@@ -14,7 +14,7 @@ Par défaut MakeMD concatène par ordre alphabétique les documents markdown pou
 
 ### Créer des documents individuels
 
-Pour le format pdf il est possible de créer pour chaque fichier d'entrée un fichier de sortie en utilisant l'option Create file individualy. Dans ce cas précis MakeMD utilisera, en plus des [fichiers de configuration](../Fichiers-de-configuration-.yml) .yml, les métadonnées présentes dans les entêtes de chaque fichier markdown lors de la création des documents. Il est ainsi possible de spécifier pour chaque document un titre et un auteur spécifique.
+Pour le format pdf, il est possible de créer pour chaque fichier d'entrée un fichier de sortie en utilisant l'option Create file individualy. Dans ce cas précis MakeMD utilisera, en plus des [fichiers de configuration](../Fichiers-de-configuration-.yml) .yml, les métadonnées présentes dans les entêtes de chaque fichier markdown lors de la création des documents. Il est ainsi possible de spécifier pour chaque document un titre et un auteur spécifique.
 
 ```md
 ---
