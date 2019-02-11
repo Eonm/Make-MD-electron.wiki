@@ -1,12 +1,12 @@
 ## Créer son projet
 
-Les projet MakeMD sont créer depuis l'écran d’accueil du logiciel.
+Les projets MakeMD sont créés depuis l'écran d’accueil du logiciel.
 
-Après avoir créer un nouveau projet avec MakeMD les fichiers markdown doivent êtres placés dans le dossier `./md/` situé à la racine du projet.
+Après avoir créé un nouveau projet avec MakeMD les fichiers markdown doivent êtres placés dans le dossier `./md/` situé à la racine du projet.
 
 ## Créer des documents
 
-Make MD permet de créer des pdf, des présentation (reveal.js) ainsi que des gitbook.
+Make MD permet de créer des pdf, des présentations (reveal.js) ainsi que des gitbook.
 
 ### Ordre de création des documents
 
