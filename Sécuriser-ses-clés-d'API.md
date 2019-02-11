@@ -1,6 +1,6 @@
 # Les variables d'environnement
 
-Pour éviter de dévoiler ses clé d'API dans un fichier de configuration il est possible d'utiliser à la place des variables d’environnement.
+Pour éviter de dévoiler ses clés d'API dans un fichier de configuration il est possible d'utiliser à la place des variables d’environnement.
 
 Dans notre cas la clé d'API de Zotero pourra être remplacée par la variable d'environnement suivante dans le champ  Zotero API Key : `$ZOTERO_API_KEY`
 
