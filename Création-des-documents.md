@@ -10,12 +10,20 @@ Make MD permet de créer des pdf, des présentation (reveal.js) ainsi que des gi
 
 ### Ordre de création des documents
 
-Par défaut MakeMD concatène par ordre alphabétique les documents markdown pour ne former qu'un seul fichier de sortie. Il est néanmoins possible, pour le format pdf, de générer pour chaque fichier markdown un fichier pdf différent. Il s'agît de l'option : Create file individualy. Dans ce cas précis MakeMD utilisera, en plus du [fichier de configuration](../Fichiers-de-configuration-.yml) .yml, les métadonnées présentes dans les entêtes de chaque fichier markdown pour créer les différents documents. Il est ainsi possible de spécifier en entête de chaque fichier le titre et l'auteur du document.
+Par défaut MakeMD concatène par ordre alphabétique les documents markdown pour ne former qu'un seul fichier de sortie.
+
+### Créer des documents individuels
+
+Il est possible de créer pour chaque fichier d'entrée un fichier de sortie en utilisant l'option Create file individualy. Dans ce cas précis MakeMD utilisera, en plus des [fichiers de configuration](../Fichiers-de-configuration-.yml) .yml, les métadonnées présentes dans les entêtes de chaque fichier markdown lors de la création des documents. Il est ainsi possible de spécifier pour chaque document un titre et un auteur spécifique.
 
 ```md
 ---
 title: Documentation de MakeMD
 author: eonm
 ---
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+sed eiusmod tempor incididunt ut labore et dolore magna aliqua
+
 ```
 
