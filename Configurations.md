@@ -16,7 +16,7 @@ Le fichier Makefile est utilisé par le logiciel [make](https://fr.wikipedia.org
 
 Ce fichier contient les variables d’environnement qu'utilise par défaut MakeMD pour créer de nouveaux projets. 
 
-Ces variables sont utilisées pour créer le fichier `.env` situé à la racine de chaque projet MakeMD. Elles servent également à créer les différents dossiers du projet (md, pdf, presentation, etc).
+Ces variables sont utilisées pour créer le fichier `.env` situé à la racine de chaque projet MakeMD. Elles servent également à créer les différents dossiers du projet (`./md/`, `./pdf/`, `./presentation/`, etc).
 
 ## Templates/
 
