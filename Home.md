@@ -1,3 +1,3 @@
 # MakeMD
 
-_Build academic materials with make pandoc zotero and markdown_
+_Build academic materials with make pandoc Zotero and markdown_
