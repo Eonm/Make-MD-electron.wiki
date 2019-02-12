@@ -1,16 +1,16 @@
 # Modifier les fichiers de configuration
 
-L'ensemble de fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présents dans ce répertoire peuvent être changés pour modifier le comportement de MakeMD.
+L'ensemble des fichiers de configuration sont situés dans le dossier `~/.config/MakeMD/`. Les fichiers présents dans ce répertoire peuvent être changés pour modifier le comportement de MakeMD.
 
 ## Restaurer la configuration par défaut
 
-Pour restaurer la configuration par défaut il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstallés au prochain démarrage de l'application.
+Pour restaurer la configuration par défaut, il suffit de supprimer le dossier `~/.config/MakeMD/`. Les fichiers de configuration seront automatiquement réinstallés au prochain démarrage de l'application.
 
 Il est possible de ne restaurer que certains fichiers en procédant à leur suppression.
 
 ## Makefile
 
-Le fichier Makefile est utilisé par le logiciel [make](https://fr.wikipedia.org/wiki/Make) pour créer l'ensemble des documents. Ce fichier peut être modifié pour changer la façon dont pandoc créer les documents.
+Le fichier Makefile est utilisé par le logiciel [make](https://fr.wikipedia.org/wiki/Make) pour créer l'ensemble des documents. Ce fichier peut être modifié pour changer la façon dont pandoc crée les documents.
 
 ## make-md.rc
 
