@@ -24,7 +24,7 @@ csl: ./bib/style.csl
 ---
 ```
 
-:warning: __Lorsque vous changer dans MakeMD l'emplacement du fichier contenant la bibliographie ou le fichier CSL, veillez à bien refléter ce changement dans le fichier de configuration .yml__
+:warning: __Lorsque vous changer dans MakeMD l'emplacement du fichier contenant la bibliographie ou le fichier CSL, veillez aussi à bien procéder à ce changement dans le fichier de configuration .yml__
 
 ## Customisation des documents pdf avec latex
 
@@ -56,7 +56,7 @@ header-includes:
 ---
 ```
 
-:warning: __Pour cette section veillez à bien avoir les paquets latex nécessaires. Pour éviter les erreurs vous pouvez installer l'ensemble des composants latex grâce au paquet `texlive-full`__
+:warning: __Pour cette section, veillez à bien avoir les paquets latex nécessaires. Pour éviter les erreurs, vous pouvez installer l'ensemble des composants latex grâce au paquet `texlive-full`__
 
 __Préciser la langue à utiliser__
 
